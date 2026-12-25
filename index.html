@@ -33,6 +33,64 @@
 @keyframes ss-bounce{0%,100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,.2,1)}}
 @media (max-width:767px){.ss-card .ss-face{border-radius:4vw}}
 @media (prefers-reduced-motion:reduce){.ss-hint svg{animation:none}}
+.ux-k{margin:0 0 10px;color:var(--soft)}
+.ux-h{font:800 clamp(40px,6vw,76px)/.95 'Archivo',sans-serif;letter-spacing:-.03em;margin:0}
+.ux-h em{font-family:Georgia,serif;font-weight:400;font-style:italic;color:var(--a3)}
+.ux-s{color:var(--soft);font-size:18px;max-width:560px;margin:14px 0 0}
+.ux-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
+.ux-c{all:unset;cursor:pointer;display:block;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .25s,box-shadow .25s}
+.ux-c:hover,.ux-c:focus-visible{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 24px 50px rgba(0,0,0,.14)}
+.ux-c:focus-visible{outline:3px solid var(--a3);outline-offset:3px}
+.ux-c img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover}
+.ux-c div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px}
+.ux-c b{font:800 22px 'Archivo',sans-serif}
+.ux-c span{font:12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:99px;border:1px solid var(--ink)}
+.ux-lb{position:fixed;inset:0;z-index:90;background:rgba(10,10,10,.92);display:grid;place-items:center;padding:4vw}
+.ux-lb[hidden]{display:none}
+.ux-lb img{max-width:100%;max-height:82vh;border-radius:16px}
+.ux-lb p{color:#fff;margin:14px 0 0;text-align:center}
+.ux-x{position:absolute;right:18px;top:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:28px;cursor:pointer}
+@media(max-width:700px){.ux-grid{grid-template-columns:1fr}}
+.play{margin-top:24px;background:#c8f560;color:#121212;border:2px solid #121212;border-radius:24px;padding:clamp(20px,3vw,34px);box-shadow:8px 8px 0 #121212}
+.pl-head h3{font-size:clamp(36px,5vw,60px);margin:6px 0 8px}
+.pl-head p{margin:0;max-width:560px}
+.pl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.pl-card{background:#fffdf6;border:2px solid #121212;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.pl-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pl-top b{font:800 22px 'Archivo',sans-serif}
+.pl-top span{font-size:11px;opacity:.7}
+.pl-btn{min-height:46px;padding:0 22px;border-radius:99px;border:2px solid #121212;background:#121212;color:#fff;font:800 16px 'Archivo',sans-serif;cursor:pointer;align-self:flex-start;box-shadow:0 4px 0 #555;transition:transform .12s,box-shadow .12s}
+.pl-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #555}
+.pl-btn:focus-visible{outline:3px solid #2d5bff;outline-offset:3px}
+.bw{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;aspect-ratio:6/5;background:#dfe9f2;border-radius:14px;padding:9px}
+.bw button{border:0;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 35% 30%,#fff 0 18%,#cfe3f5 40%,#9fc2e2 100%);box-shadow:inset -3px -4px 6px rgba(60,100,140,.35),0 2px 3px rgba(0,0,0,.12);transition:transform .08s}
+.bw button:hover{transform:scale(1.06)}
+.bw button.pop{background:radial-gradient(circle,#c9d8e6 0 45%,#b5c8da 100%);box-shadow:inset 2px 3px 5px rgba(0,0,0,.18);transform:scale(.86);cursor:default}
+.br{aspect-ratio:6/5;border-radius:14px;background:radial-gradient(circle,#ffe9c7,#ffd08a);display:grid;place-items:center;overflow:hidden}
+.br-c{width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffb067,#e8542b);display:grid;place-content:center;text-align:center;color:#fff;transform:scale(.55);transition:transform 4s ease-in-out;box-shadow:0 0 0 18px rgba(232,84,43,.12),0 0 0 40px rgba(232,84,43,.06)}
+.br-c span{font:800 22px 'Archivo',sans-serif}
+.br-c small{font:14px ui-monospace,monospace;opacity:.85;margin-top:4px}
+.cc{position:relative;aspect-ratio:6/5;border-radius:14px;overflow:hidden;background:linear-gradient(#1b2147,#3a2a5e)}
+.cc canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+.cc canvas:focus-visible{box-shadow:inset 0 0 0 3px #c8f560}
+.cc-o{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;color:#fff;background:rgba(27,33,71,.72);padding:14px}
+.cc-o b{font:800 28px 'Archivo',sans-serif}
+.cc-o span{font-size:14px;line-height:1.45;opacity:.9}
+.cc-o .pl-btn{align-self:center;background:#c8f560;color:#121212;box-shadow:0 4px 0 #6d8f1e}
+.cc-o[hidden]{display:none}
+@media(max-width:960px){.pl-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.pl-grid{grid-template-columns:1fr}}
+
+#play-slot{height:var(--playH,1100px)}
+#play-host{position:absolute;left:0;top:0;z-index:2;font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.5}
+#play-host button{font-family:'Archivo',system-ui,sans-serif}
+#play-host .play{margin-top:0}
+#uiux{--soft:#A9A59C;--line:#2a2a2a;--card:#141414;--ink:#F5F3EE;--a3:#FF4D2E;margin-top:90px}
+#uiux .ux-c span{border-color:#F5F3EE}
+#uiux .ux-c b{color:#F5F3EE}
+#play .mono{font-family:ui-monospace,monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+#play h3{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:900;text-transform:uppercase;line-height:.9}
+#play h3 em{font-family:Georgia,serif;text-transform:none;font-weight:400}
 </style>
 </head>
 <body>
@@ -249,6 +307,15 @@ a{color:#F5F3EE}a:hover{color:#FFFFFF}
 <figure class="work" style="margin: 0"><div style="aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; background: #1a1a1a"><img class="img" src="/images/poster-agent-glowbook.jpg" alt="Poster: GlowBook" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #D8D4CB">GlowBook</figcaption></figure>
 </div>
 </div>
+<div id="uiux">
+<h3 class="disp rv" style="margin: 0 0 12px; font-size: clamp(40px, 5vw, 76px); line-height: .9">UI/UX concepts<span style="color: {{accent}}">.</span></h3>
+<p style="margin: 0 0 32px; max-width: 620px; font-size: 17px; line-height: 1.55; color: #A9A59C">Four app concepts I designed: two quiet and minimal, two loud and bold. Tap one to see it big.</p>
+<div class="ux-grid" id="uxGrid"><button class="ux-c" data-f="ui-gate" data-d="Gate · calm travel app: next trip, boarding pass, live flight"><img src="/images/ui-gate.jpg" alt="Gate · calm travel app: next trip, boarding pass, live flight" loading="lazy"><div><b>Gate</b><span>Minimal</span></div></button>
+<button class="ux-c" data-f="ui-monk" data-d="Monk · meditation app: breathing ring, sessions, streak calendar"><img src="/images/ui-monk.jpg" alt="Monk · meditation app: breathing ring, sessions, streak calendar" loading="lazy"><div><b>Monk</b><span>Minimal</span></div></button>
+<button class="ux-c" data-f="ui-thali" data-d="Thali Now! · bold desi food delivery app"><img src="/images/ui-thali.jpg" alt="Thali Now! · bold desi food delivery app" loading="lazy"><div><b>Thali Now!</b><span>Bold</span></div></button>
+<button class="ux-c" data-f="ui-loud" data-d="LOUD. · gig ticketing app with one-tap seat map"><img src="/images/ui-loud.jpg" alt="LOUD. · gig ticketing app with one-tap seat map" loading="lazy"><div><b>LOUD.</b><span>Bold</span></div></button>
+</div>
+</div>
 </section>
 
 <!-- TRAVEL MAP -->
@@ -411,6 +478,9 @@ a{color:#F5F3EE}a:hover{color:#FFFFFF}
 </a>
 </div>
 </section>
+
+<!-- PLAY (placeholder; the box itself is built by play-js outside the page template) -->
+<section id="playsec" style="padding: 0 clamp(20px, 4vw, 48px) 120px"><div id="play-slot"></div></section>
 
 <!-- BASES + CONTACT -->
 <section id="contact" style="padding: 0 clamp(20px, 4vw, 48px) 100px">
@@ -708,6 +778,61 @@ class Component extends DCLogic {
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
+</script>
+<script id="play-js">
+// host the play box outside the template, pinned over #play-slot
+(()=>{const host=document.createElement('div');host.id='play-host';host.innerHTML='<div class="play" id="play">   <div class="pl-head"><p class="mono" style="opacity:.7">Built by me · free-time apps</p><h3>Take a <em>break,</em> yaar.</h3><p>Three tiny apps for when your brain needs five minutes off. No sign-up, no ads, just play.</p></div>   <div class="pl-grid">     <article class="pl-card pl-bw">       <div class="pl-top"><b>Bubble Wrap</b><span class="mono" id="bwN">0 popped</span></div>       <div class="bw" id="bw" role="group" aria-label="Bubble wrap"><button aria-label="Bubble 1"></button><button aria-label="Bubble 2"></button><button aria-label="Bubble 3"></button><button aria-label="Bubble 4"></button><button aria-label="Bubble 5"></button><button aria-label="Bubble 6"></button><button aria-label="Bubble 7"></button><button aria-label="Bubble 8"></button><button aria-label="Bubble 9"></button><button aria-label="Bubble 10"></button><button aria-label="Bubble 11"></button><button aria-label="Bubble 12"></button><button aria-label="Bubble 13"></button><button aria-label="Bubble 14"></button><button aria-label="Bubble 15"></button><button aria-label="Bubble 16"></button><button aria-label="Bubble 17"></button><button aria-label="Bubble 18"></button><button aria-label="Bubble 19"></button><button aria-label="Bubble 20"></button><button aria-label="Bubble 21"></button><button aria-label="Bubble 22"></button><button aria-label="Bubble 23"></button><button aria-label="Bubble 24"></button><button aria-label="Bubble 25"></button><button aria-label="Bubble 26"></button><button aria-label="Bubble 27"></button><button aria-label="Bubble 28"></button><button aria-label="Bubble 29"></button><button aria-label="Bubble 30"></button></div>       <button class="pl-btn" id="bwNew">New sheet</button>     </article>     <article class="pl-card pl-br">       <div class="pl-top"><b>Saans</b><span class="mono">4 · 4 · 6 breathing</span></div>       <div class="br"><div class="br-c" id="brC"><span id="brT">Tap start</span><small id="brS"></small></div></div>       <button class="pl-btn" id="brGo">Start</button>     </article>     <article class="pl-card pl-cc">       <div class="pl-top"><b>Chai Catch</b><span class="mono" id="ccHud">Best 0</span></div>       <div class="cc"><canvas id="cc" tabindex="0" aria-label="Chai Catch game: move the cup to catch chai and dodge chillies"></canvas><div class="cc-o" id="ccO"><b>Chai Catch</b><span>Catch ☕ and 🍪, dodge 🌶️.<br>Move with your mouse, finger or ← →.</span><button class="pl-btn" id="ccGo">Play</button></div></div>     </article>   </div> </div> ';document.body.appendChild(host);
+const fit=()=>{const sl=document.getElementById('play-slot');if(!sl){host.style.display='none';return;}host.style.display='';const r=sl.getBoundingClientRect();host.style.width=r.width+'px';host.style.transform='translate('+(r.left+scrollX)+'px,'+(r.top+scrollY)+'px)';const h=host.firstElementChild.offsetHeight;if(Math.abs((parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--playH'))||0)-h)>1)document.documentElement.style.setProperty('--playH',h+'px');};
+const loop=()=>{fit();requestAnimationFrame(loop);};requestAnimationFrame(loop);})();
+// UI/UX lightbox (event delegation so template re-renders don't matter)
+(()=>{const lb=document.createElement('div');lb.className='ux-lb';lb.hidden=true;lb.innerHTML='<button class="ux-x" aria-label="Close">×</button><img alt=""><p class="mono" style="font-family:ui-monospace,monospace"></p>';document.body.appendChild(lb);
+const im=lb.querySelector('img'),cap=lb.querySelector('p'),x=lb.querySelector('.ux-x');let last=null;const close=()=>{lb.hidden=true;last&&last.focus();};
+document.addEventListener('click',e=>{const b=e.target.closest('.ux-c');if(!b)return;last=b;im.src='/images/'+b.dataset.f+'.jpg';im.alt=b.dataset.d;cap.textContent=b.dataset.d;lb.hidden=false;x.focus();});
+x.addEventListener('click',close);lb.addEventListener('click',e=>{if(e.target===lb)close();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)close();});})();
+// shared tiny sound
+let AC=null;const tone=(f,d,type='sine',v=.08)=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.setValueAtTime(f,AC.currentTime);o.frequency.exponentialRampToValueAtTime(Math.max(40,f*.4),AC.currentTime+d);g.gain.setValueAtTime(v,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d);}catch(e){}};
+
+// Bubble wrap
+const whenReady=(id,fn)=>{const t=()=>{const el=document.getElementById(id);if(el&&!el.dataset.on){el.dataset.on=1;fn();}else if(!el)requestAnimationFrame(t);};t();};
+whenReady('bw',()=>{const bw=document.getElementById('bw');const n=document.getElementById('bwN');let c=0;
+const fill=()=>{bw.innerHTML=Array.from({length:30},(_,i)=>`<button aria-label="Bubble ${i+1}"></button>`).join('');};
+bw.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('pop'))return;b.classList.add('pop');b.setAttribute('aria-label','Popped');tone(700+Math.random()*500,.07,'triangle',.12);c++;n.textContent=c+' popped';if(navigator.vibrate)navigator.vibrate(8);if(!bw.querySelector('button:not(.pop)'))setTimeout(fill,600);});
+bw.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.tagName==='BUTTON'){e.preventDefault();e.target.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));}});
+document.getElementById('bwNew').addEventListener('click',fill);});
+
+// Saans breathing
+whenReady('brC',()=>{const c=document.getElementById('brC');const t=document.getElementById('brT'),s=document.getElementById('brS'),go=document.getElementById('brGo');
+const ph=[['Breathe in',4,1],['Hold',4,1],['Breathe out',6,.55]];let on=false,tm=null,tk=null;
+const run=i=>{const [lab,sec,sc]=ph[i];t.textContent=lab;c.style.transitionDuration=(i===1?0.2:sec)+'s';c.style.transform=`scale(${sc})`;let left=sec;s.textContent=left;clearInterval(tk);tk=setInterval(()=>{left--;if(left>0)s.textContent=left;},1000);tm=setTimeout(()=>run((i+1)%3),sec*1000);};
+go.addEventListener('click',()=>{on=!on;go.textContent=on?'Stop':'Start';clearTimeout(tm);clearInterval(tk);if(on)run(0);else{t.textContent='Nice. Again?';s.textContent='';c.style.transitionDuration='1s';c.style.transform='scale(.55)';}});});
+
+// Chai Catch
+whenReady('cc',()=>{const cv=document.getElementById('cc');const ctx=cv.getContext('2d'),ov=document.getElementById('ccO'),hud=document.getElementById('ccHud'),go=document.getElementById('ccGo');
+let W=0,H=0,dpr=1,px=.5,keys={},items=[],score=0,lives=3,run=false,t0=0,spawn=0,speed=1,best=0,raf=0,visible=true;
+try{best=+localStorage.getItem('sy-chai')||0;}catch(e){}hud.textContent='Best '+best;
+const size=()=>{const r=cv.getBoundingClientRect();dpr=Math.min(2,window.devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);};
+new ResizeObserver(size).observe(cv);size();
+const setX=cx=>{const r=cv.getBoundingClientRect();px=Math.min(.95,Math.max(.05,(cx-r.left)/r.width));};
+cv.addEventListener('pointermove',e=>setX(e.clientX));cv.addEventListener('pointerdown',e=>{setX(e.clientX);cv.focus();});
+cv.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){keys[e.key]=1;e.preventDefault();}});cv.addEventListener('keyup',e=>{keys[e.key]=0;});
+const types=[['☕',1,.62],['🍪',2,.16],['🌶️',-1,.22]];
+const pick=()=>{let r=Math.random(),a=0;for(const t of types){a+=t[2];if(r<a)return t;}return types[0];};
+const end=()=>{run=false;paused=false;cancelAnimationFrame(raf);if(score>best){best=score;try{localStorage.setItem('sy-chai',best);}catch(e){}}hud.textContent='Best '+best;ov.querySelector('b').textContent=score>=best&&score>0?'New best: '+score+'!':'Score: '+score;ov.querySelector('span').innerHTML='Chai thanda ho gaya. One more round?';go.textContent='Play again';ov.hidden=false;go.focus();tone(220,.4,'sawtooth',.06);};
+const draw=()=>{ctx.clearRect(0,0,W,H);for(let i=0;i<26;i++){ctx.fillStyle='rgba(255,255,255,'+(.15+.25*((i*37)%7)/7)+')';ctx.fillRect((i*97)%W,(i*53+t0*.01*(1+i%3))%H,2,2);}
+const fs=Math.max(24,W*.075);ctx.font=fs+'px serif';ctx.textAlign='center';ctx.textBaseline='middle';for(const it of items)ctx.fillText(it.e,it.x*W,it.y);
+const cx=px*W,cy=H-fs*.75;ctx.font=(fs*1.35)+'px serif';ctx.fillText('🫖',cx,cy);
+ctx.font='700 '+Math.max(14,W*.045)+'px Inter, sans-serif';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.fillText('★ '+score,12,20);ctx.textAlign='right';ctx.fillText('❤'.repeat(lives),W-12,20);};
+const loop=ts=>{if(!run)return;const dt=Math.min(.05,(ts-(loop.l||ts))/1000);loop.l=ts;t0+=dt*1000;
+if(keys.ArrowLeft)px=Math.max(.05,px-dt*.9);if(keys.ArrowRight)px=Math.min(.95,px+dt*.9);
+speed=1+t0/25000;spawn-=dt;if(spawn<=0){const t=pick();items.push({e:t[0],v:t[1],x:.06+Math.random()*.88,y:-20});spawn=Math.max(.32,.9-t0/60000);}
+const fs=Math.max(24,W*.075),cy=H-fs*.75;
+for(const it of items){it.y+=H*.42*speed*dt;if(!it.done&&it.y>cy-fs*.6&&it.y<cy+fs*.4&&Math.abs(it.x-px)*W<fs*.85){it.done=1;if(it.v>0){score+=it.v;tone(880,.1,'sine',.07);}else{lives--;tone(160,.25,'square',.06);if(navigator.vibrate)navigator.vibrate(60);}}}
+items=items.filter(it=>!it.done&&it.y<H+30);draw();if(lives<=0)return end();raf=requestAnimationFrame(loop);};
+const start=()=>{paused=false;items=[];score=0;lives=3;t0=0;spawn=0;loop.l=0;run=true;ov.hidden=true;cv.focus();raf=requestAnimationFrame(loop);};
+let paused=false;
+go.addEventListener('click',()=>{if(paused){paused=false;run=true;ov.hidden=true;loop.l=0;cv.focus();raf=requestAnimationFrame(loop);}else start();});
+new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting&&run){run=false;paused=true;cancelAnimationFrame(raf);ov.querySelector('b').textContent='Paused';ov.querySelector('span').textContent='Score '+score+'. You scrolled away, so I paused it.';go.textContent='Resume';ov.hidden=false;}}}).observe(cv);
+draw();});
 </script>
 </body>
 </html>
